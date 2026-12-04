@@ -3,7 +3,7 @@
   <head>
     <meta charSet="utf-8"/>
     <meta http-equiv="x-ua-compatible" content="ie=edge"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, maximum-scale=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
 
     <link rel = "stylesheet" type = 'text/css' href = './css/sub_common.css'/>
     
@@ -19,11 +19,24 @@
     </script>
     <meta name="theme-color" content="#51247a"/>
     <script type = "text/javascript" src = './js/common.js'></script>
-    <!-- 注释内容 -->
-    <!--
-    <title data-react-helmet="true">ADMA 2027 - Osaka, Japan</title>
-    -->
-    <title data-react-helmet="true">ADMA 2027</title>
+    <title data-react-helmet="true">Attractions | ADMA 2027 - Osaka, Japan</title>
+    <meta name="description" content="Explore Osaka during ADMA 2027: Shinsaibashi, Dotonbori, Osaka Castle, Universal Studios Japan (USJ), and Osaka Aquarium Kaiyukan.">
+    <style>
+      .attractions-page { font-size: 1rem; line-height: 1.65; }
+      .attractions-intro { margin-bottom: 1.75rem; }
+      .attraction-row { display: grid; grid-template-columns: minmax(0, 40fr) minmax(0, 55fr); gap: 5%; align-items: start; padding: 1.75rem 0; border-top: 1px solid #e5e7eb; }
+      .attraction-photo { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 5px 5px 10px #0004; }
+      .attraction-copy { min-width: 0; }
+      .attraction-copy h2 { font-size: 1.125rem; line-height: 1.5; text-align: center; margin: 0.5rem 0 1rem; }
+      .attraction-copy p { margin: 0 0 0.75rem; }
+      .attraction-copy a { display: inline; text-decoration: underline; text-underline-offset: 0.15em; }
+      .attraction-copy a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+      .attraction-credit { font-size: 0.875rem; }
+      @media (max-width: 639px) {
+        .attraction-row { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+        .attraction-copy h2 { margin-top: 0; }
+      }
+    </style>
   </head>
   <body>
     <div id="___gatsby">
@@ -32,51 +45,92 @@
           <div id="header-placeholder"></div>
           <div class="w-full h-16">
           </div>
-
-           <main class="w-full" style="flex:1;">
-            <p style="
-                font-size: 32px;
-                margin: 8px 0 0 10px;
-            ">
-              To be announced.
-            </p>
+          <main class="w-full">
+            <div class="global-wrapper pb-12 attractions-page" style="max-width:59rem" id="welcome">
+              <div class="px-0 sm:px-7">
+                <h1 class="pt-9 mb-5 font-titleFont text-3xl text-mainPurple font-extrabold">Attractions Nearby</h1>
+                <p class="attractions-intro">Discover Osaka during your visit to ADMA 2027, from lively shopping streets and historic landmarks to theme park adventures and marine life.</p>
+                <article class="attraction-row" aria-labelledby="shinsaibashi-title">
+                  <img src="img/attractions/shinsaibashi.jpg" alt="Shops and pedestrians beneath the covered Shinsaibashi-suji shopping arcade" width="960" height="720" loading="eager" decoding="async" class="attraction-photo">
+                  <div class="attraction-copy">
+                    <h2 id="shinsaibashi-title" class="font-titleFont text-mainPurple font-extrabold">Shinsaibashi</h2>
+                    <p>Shinsaibashi is one of Osaka&#x27;s most popular shopping districts, centered on the covered Shinsaibashi-suji shopping street. The arcade brings together fashion boutiques, department stores, traditional shops, and restaurants. Visitors can browse for souvenirs, discover Japanese and international brands, and enjoy the lively atmosphere of the Minami area. Nearby Dotonbori makes it easy to combine shopping with a taste of Osaka&#x27;s food culture.</p>
+                    <p class="attraction-link"><a href="https://osaka-info.jp/en/spot/shinsaibashi-suji-shopping-street/">Visitor information<span class="sr-only">: Shinsaibashi</span></a></p>
+                    <p class="attraction-credit"><em>Photo by <a href="https://commons.wikimedia.org/wiki/File:Shinsaibashi_Day_view_201406.jpg">Wing1990hk</a>. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</em></p>
+                  </div>
+                </article>
+                <article class="attraction-row" aria-labelledby="dotonbori-title">
+                  <img src="img/attractions/dotonbori.jpg" alt="Illuminated signs and buildings along the Dotonbori canal at night" width="960" height="643" loading="lazy" decoding="async" class="attraction-photo">
+                  <div class="attraction-copy">
+                    <h2 id="dotonbori-title" class="font-titleFont text-mainPurple font-extrabold">Dotonbori</h2>
+                    <p>Dotonbori is a lively dining and entertainment district in the heart of Osaka&#x27;s Minami area. Famous for its illuminated billboards, including the Glico running man, it offers a memorable introduction to the city&#x27;s energetic atmosphere. Visitors can stroll along the canal, explore the surrounding streets, and try Osaka specialties such as takoyaki and okonomiyaki.</p>
+                    <p class="attraction-link"><a href="https://www.osaka-info.jp/en/spot/dotonbori/">Visitor information<span class="sr-only">: Dotonbori</span></a></p>
+                    <p class="attraction-credit"><em>Photo by <a href="https://commons.wikimedia.org/wiki/File:Dotonbori_at_night.JPG">Cristian O. Arone</a>. <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</em></p>
+                  </div>
+                </article>
+                <article class="attraction-row" aria-labelledby="osaka_castle-title">
+                  <img src="img/attractions/osaka_castle.jpg" alt="Osaka Castle rising above trees and stone walls" width="960" height="719" loading="lazy" decoding="async" class="attraction-photo">
+                  <div class="attraction-copy">
+                    <h2 id="osaka_castle-title" class="font-titleFont text-mainPurple font-extrabold">Osaka Castle</h2>
+                    <p>Osaka Castle is one of the city&#x27;s best-known landmarks. Originally built by Toyotomi Hideyoshi in the 16th century, it played an important role in the unification of Japan. The present main tower houses a history museum and an observation deck overlooking the city. The surrounding Osaka Castle Park offers spacious walking paths, impressive stone walls, and seasonal flowers.</p>
+                    <p class="attraction-link"><a href="https://www.osaka-info.jp/en/spot/osaka-castle-main-keep/">Visitor information<span class="sr-only">: Osaka Castle</span></a></p>
+                    <p class="attraction-credit"><em>Photo by <a href="https://commons.wikimedia.org/wiki/File:Osaka_Castle_in_Osaka%2C_Japan.jpg">Didier Moïse</a>. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</em></p>
+                  </div>
+                </article>
+                <article class="attraction-row" aria-labelledby="usj-title">
+                  <img src="img/attractions/usj.jpg" alt="Entrance arches at Universal Studios Japan beneath a blue sky" width="960" height="540" loading="lazy" decoding="async" class="attraction-photo">
+                  <div class="attraction-copy">
+                    <h2 id="usj-title" class="font-titleFont text-mainPurple font-extrabold">Universal Studios Japan (USJ)</h2>
+                    <p>Universal Studios Japan (USJ) is a major theme park in Osaka, offering immersive themed areas, exciting rides, and live entertainment. Its attractions bring the worlds of popular films, games, and characters to life, making it a popular destination for visitors of all ages. With restaurants, shops, and seasonal events throughout the park, USJ offers plenty to explore during a day away from the conference.</p>
+                    <p class="attraction-link"><a href="https://www.usj.co.jp/web/en/us">Visitor information<span class="sr-only">: Universal Studios Japan (USJ)</span></a></p>
+                    <p class="attraction-credit"><em>Photo by <a href="https://commons.wikimedia.org/wiki/File:USJ_Entrance_-_2020-01-01.jpg">RareButterflyDoors</a>. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</em></p>
+                  </div>
+                </article>
+                <article class="attraction-row" aria-labelledby="kaiyukan-title">
+                  <img src="img/attractions/kaiyukan.jpg" alt="The distinctive red and blue exterior of Osaka Aquarium Kaiyukan" width="960" height="640" loading="lazy" decoding="async" class="attraction-photo">
+                  <div class="attraction-copy">
+                    <h2 id="kaiyukan-title" class="font-titleFont text-mainPurple font-extrabold">Osaka Aquarium Kaiyukan</h2>
+                    <p>Osaka Aquarium Kaiyukan is a landmark attraction in the Osaka Bay area, showcasing marine life from the Pacific Ocean and its surrounding regions. Its exhibits recreate a variety of natural habitats, with the large Pacific Ocean tank and its whale sharks as a highlight. Visitors can also discover penguins, dolphins, rays, and jellyfish while exploring the aquarium&#x27;s underwater world.</p>
+                    <p class="attraction-link"><a href="https://www.osaka-info.jp/en/spot/osaka-aquarium-kaiyukan/">Visitor information<span class="sr-only">: Osaka Aquarium Kaiyukan</span></a></p>
+                    <p class="attraction-credit"><em>Photo by <a href="https://commons.wikimedia.org/wiki/File:Osaka_Aquarium_Kaiyukan_2022-04-24.jpg">Dick Thomas Johnson</a>. <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</em></p>
+                  </div>
+                </article>
+              </div>
+            </div>
           </main>
-
-
-
-
-
-
-
-
-
-
-
           <div id="footer-placeholder"></div>
         </div>
       </div>
       <div id="gatsby-announcer" style="position:absolute;top:0;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border:0" aria-live="assertive" aria-atomic="true">
       </div>
     </div>
+    <script>
+      function show_mobile_nav() {
+        const menu = document.getElementById('mobile_menu');
+        if (!menu) return;
+        const expanded = menu.classList.contains('hidden');
+        menu.className = expanded ? 'md:hidden' : 'hidden';
+        document.getElementById('menu_icon_1').setAttribute('class', (expanded ? 'hidden' : 'block') + ' h-6 w-6');
+        document.getElementById('menu_icon_2').setAttribute('class', (expanded ? 'block' : 'hidden') + ' h-6 w-6');
+        const button = document.querySelector('#header-placeholder button[aria-expanded]');
+        if (button) button.setAttribute('aria-expanded', String(expanded));
+      }
+      // Use page-relative paths so shared templates also load in a project subdirectory.
+      ['header', 'footer'].forEach(function (part) {
+        fetch('./' + part + '.html')
+          .then(function (response) {
+            if (!response.ok) throw new Error('Unable to load ' + part);
+            return response.text();
+          })
+          .then(function (html) {
+            document.getElementById(part + '-placeholder').innerHTML = html;
+            if (part === 'header') {
+              const button = document.querySelector('#header-placeholder button[aria-controls]');
+              if (button) button.setAttribute('aria-controls', 'mobile_menu');
+            }
+          })
+          .catch(function (error) { console.error(error); });
+      });
+    </script>
   </body>
-  <script>
-    function show_mobile_nav()
-    {
-      var current_class = document.getElementById('mobile_menu').className;
-      if (current_class == 'hidden')
-      {
-        document.getElementById('mobile_menu').setAttribute('class', 'md:hidden');
-        document.getElementById('menu_icon_1').setAttribute('class', 'hidden h-6 w-6');
-        document.getElementById('menu_icon_2').setAttribute('class', 'block h-6 w-6');
-      }
-      else
-      {
-        document.getElementById('mobile_menu').setAttribute('class', 'hidden');
-        document.getElementById('menu_icon_1').setAttribute('class', 'block h-6 w-6');
-        document.getElementById('menu_icon_2').setAttribute('class', 'hidden h-6 w-6');
-      }
-    }
-  </script>
-    <script src="js/load_header.js"></script>
-    <script src="js/load_footer.js"></script>
 </html>
